@@ -1,0 +1,13 @@
+@font-face {
+    font-family: "RobotoFlex";
+    src: url(./RobotoFlex.woff2) format("woff2"),
+         url(./RobotoFlex.woff) format("woff"),
+         url(./RobotoFlex.ttf) format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+.custom-font {
+    font-family: "RobotoFlex", Arial;
+}
